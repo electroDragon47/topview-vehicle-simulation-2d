@@ -11,3 +11,8 @@ void Obstacle::update(sf::RenderWindow& window)
 {
     window.draw(sprite);
 }
+
+sf::FloatRect Obstacle::getData()
+{
+    return sprite.getGlobalBounds();
+}

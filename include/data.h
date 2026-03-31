@@ -9,4 +9,5 @@ class Data
     float vy;
     float ax;
     float ay;
+    float angle;
 };

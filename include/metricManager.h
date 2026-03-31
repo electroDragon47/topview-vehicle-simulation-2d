@@ -11,6 +11,7 @@ class MetricManager
     float VelY;
     float accX;
     float accY;
+    float rotation;
 
     public:
     MetricManager();

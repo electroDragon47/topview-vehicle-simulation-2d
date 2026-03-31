@@ -14,7 +14,7 @@ MetricManager::MetricManager()
 
 void MetricManager::Update(sf::RenderWindow& window)
 {
-    nums = "x : " + std::to_string(PosX) + "\ny : " + std::to_string(PosY) + "\nVx : " + std::to_string(VelX) + "\nVy: " + std::to_string(VelY/20.f) + "\n";
+    nums = "x : " + std::to_string(PosX) + "\ny : " + std::to_string(PosY) + "\nVx : " + std::to_string(VelX/20.f) + "\nVy: " + std::to_string(VelY/20.f) + "\nRotation : " + std::to_string(rotation) + "\n";
     metrics.setString(nums);
     window.draw(metrics);
 }
@@ -25,4 +25,5 @@ void MetricManager::getData(Data data)
     PosY = data.py;
     VelX = data.vx;
     VelY = data.vy;
+    rotation = data.angle;
 }

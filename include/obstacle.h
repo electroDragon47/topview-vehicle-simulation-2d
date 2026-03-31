@@ -9,5 +9,6 @@ class Obstacle
     public:
     Obstacle(float height , float width , float posX, float posY);
     void update(sf::RenderWindow& window);
+    sf::FloatRect getData();
 
 };
