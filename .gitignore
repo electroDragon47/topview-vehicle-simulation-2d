@@ -1,0 +1,39 @@
+# 🔧 Build files
+build/
+bin/
+obj/
+assets/
+*.o
+*.obj
+*.exe
+*.out
+*.app
+
+# 🧠 CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# 🧾 Logs
+*.log
+
+# 🧬 Visual Studio / VSCode
+.vscode/
+.vs/
+*.vcxproj*
+*.sln
+
+# 🧪 Debug files
+*.pdb
+
+# 📦 SFML DLLs (optional — depends)
+*.dll
+
+# 🧹 Temporary files
+*.tmp
+*.temp
+
+# 🗑 OS junk
+.DS_Store
+Thumbs.db
